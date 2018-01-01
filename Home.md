@@ -7,3 +7,11 @@ This will start the interactive console UI.
 
 ![](https://github.com/stevechappell2000/CruiseExecutable/blob/master/cruiseExecutable_01.png)
 
+2
+![](https://github.com/stevechappell2000/CruiseExecutable/blob/master/cruiseExecutable_02.png)
+
+3
+![](https://github.com/stevechappell2000/CruiseExecutable/blob/master/cruiseExecutable_03.png)
+
+4
+![](https://github.com/stevechappell2000/CruiseExecutable/blob/master/cruiseExecutable_04.png)
