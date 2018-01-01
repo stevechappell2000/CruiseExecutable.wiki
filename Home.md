@@ -1,4 +1,5 @@
 [Home](https://github.com/stevechappell2000/cruise/wiki)
+**NOTE:** _This JAR is not intended for Production use. It is simply a test bed for Cruise Service Engine. This Jar contains both a console based and a Jetty based interface and all the current plugins. It is not secure, nor is it optimized for efficient resource usage. This kitchen sink JAR is over 75mb in size._
 
 ### Cruise Executable JAR
 The Cruise executable jar can be deployed to any container with a Java 8 virtual machine. Once installed you can run it by executing; 
