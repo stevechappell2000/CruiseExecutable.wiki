@@ -20,3 +20,9 @@ Select a plug-in (in this case just select the CruiseCorePlugin (number selectio
 ![](https://github.com/stevechappell2000/CruiseExecutable/blob/master/cruiseExecutable_04.png)
 
 Enter all the parameters, once all the required parameters are entered the service will be executed.
+
+## Example 2:
+In this example, we assume you have the CruiseJS plugin available (by default you do). Here we will simply execute a server side script that outputs "Hello" to stdout.
+
+![](https://github.com/stevechappell2000/CruiseExecutable/blob/master/cruiseExecutable_05.png)
+
