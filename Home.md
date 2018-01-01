@@ -7,11 +7,15 @@ This will start the interactive console UI.
 
 ![](https://github.com/stevechappell2000/CruiseExecutable/blob/master/cruiseExecutable_01.png)
 
-2
-![](https://github.com/stevechappell2000/CruiseExecutable/blob/master/cruiseExecutable_02.png)
+at the prompt for UserName and Password, simply enter "admin" for both.
 
-3
+![](https://github.com/stevechappell2000/CruiseExecutable/blob/master/cruiseExecutable_02.png)
+Then select option "1" to execute a plugin
+
 ![](https://github.com/stevechappell2000/CruiseExecutable/blob/master/cruiseExecutable_03.png)
 
-4
+Select a plug-in (in this case just select the CruiseCorePlugin (number selections may vary).
+
 ![](https://github.com/stevechappell2000/CruiseExecutable/blob/master/cruiseExecutable_04.png)
+
+Enter all the parameters, once all the required parameters are entered the service will be executed.
