@@ -7,10 +7,11 @@ This will start the interactive console UI.
 
 ![](https://github.com/stevechappell2000/CruiseExecutable/blob/master/cruiseExecutable_01.png)
 
-at the prompt for UserName and Password, simply enter "admin" for both.
+at the prompt for UserName and Password, simply enter "admin" for both. At the first prompt select option "1" to execute a plugin.
 
 ![](https://github.com/stevechappell2000/CruiseExecutable/blob/master/cruiseExecutable_02.png)
-Then select option "1" to execute a plugin
+
+Select the CruiseCorePlugin
 
 ![](https://github.com/stevechappell2000/CruiseExecutable/blob/master/cruiseExecutable_03.png)
 
